@@ -1,0 +1,10 @@
+**/build/
+.gradle/
+**/local.properties
+.cxx/
+captures/
+*.iml
+.idea/
+
+# Local toolchain (JDK, Android SDK); too large for GitHub and machine-specific
+.tools/
